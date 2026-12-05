@@ -37,9 +37,7 @@ Nearly 400 merged pull requests outside my own projects. The ones I keep returni
 
 Smaller fixes, usually filed where a tool got in my way: [scipy](https://github.com/scipy/scipy), [cvxpy](https://github.com/cvxpy/cvxpy), [marimo](https://github.com/marimo-team/marimo), [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt), [Clarabel](https://github.com/oxfordcontrol/Clarabel.rs), [Kaleido](https://github.com/plotly/Kaleido), [finmarketpy](https://github.com/cuemacro/finmarketpy), [connector-x](https://github.com/sfu-db/connector-x), [ISLP labs](https://github.com/intro-stat-learning/ISLP_labs).
 
-[![committers.top badge](https://user-badge.committers.top/uae_private/tschm.svg?cache_bust=1)](https://user-badge.committers.top/uae_private/tschm)
-
-That badge measures volume, and volume was never the point. A more useful measure is what is still open. The table below is regenerated nightly, so a new project joins it on its first release without anyone editing this file.
+The table below is regenerated nightly, so a new project joins it on its first release without anyone editing this file.
 
 <!-- DIAGNOSTICS:START -->
 | | quality | coverage | downloads | issues | pull requests | branches | releases | latest | last commit |
