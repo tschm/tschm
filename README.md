@@ -2,33 +2,54 @@
 
 I build optimization algorithms and research tooling for quantitative finance, from Palo Alto and Abu Dhabi.
 
-Rhodes Scholar at Balliol College, Oxford, from 2004. DPhil on fast matrix functions, supervised by Nick Trefethen. Shadows of that past
+### Oxford
 
+Rhodes Scholar at Balliol College from 2004, then a DPhil on fast matrix functions under Nick Trefethen. What survives of that work:
+
+* [phi-functions](https://github.com/tschm/phi-functions) — rational approximation of the exponential and the phi functions of exponential integrators, via Carathéodory–Fejér approximation and Talbot contours
 * [nncg](https://github.com/jebel-quant/nncg) — non-negative conjugate gradients, the reference implementation for Schmelzer & Stoll
 * [mean_variance_solvers](https://github.com/jebel-quant/mean_variance_solvers) — matrix-free and direct solvers for long-only mean-variance portfolios
 
-Quantitative hedge funds from 2007, and higher-dimensional convex problems
+### Hedge funds
+
+Quantitative hedge funds from 2007, which meant convex problems in more dimensions than a thesis ever needs:
 
 * [linalg](https://github.com/jebel-quant/linalg) — the linear algebra underneath portfolio optimization
-* [cvxcla](https://github.com/cvxgrp/cvxcla) — the critical line algorithm: exact efficient frontiers rather than sampled ones
+* [quadprog](https://github.com/jebel-quant/quadprog) — the Goldfarb–Idnani dual QP solver in pure NumPy and SciPy, no compiler required
 * [pyhrp](https://github.com/tschm/pyhrp) — hierarchical risk parity, Schur complement risk parity, 1/N
 * [jquantstats](https://github.com/jebel-quant/jquantstats) — time series and portfolio analytics
 * [basanos](https://github.com/jebel-quant/basanos) — a first hurdle for expected returns
-* [cs](https://github.com/tschm/cs) — the 10-line CTA, and what convex programming reveals about its Sharpe ratio, kurtosis and trading costs. The engine underneath it is [TinyCTA](https://github.com/tschm/TinyCTA)
+* [cs](https://github.com/tschm/cs) — the 10-line CTA, and what convex programming reveals about its Sharpe ratio, kurtosis and trading costs; the engine underneath is [TinyCTA](https://github.com/tschm/TinyCTA)
 
-Visiting scholar at Stanford in 2023, working with Stephen Boyd. Hence the [cvxgrp](https://github.com/cvxgrp) work: `cvxcla` above, plus [simulator](https://github.com/cvxgrp/simulator) for backtests small enough to read, [cvxrisk](https://github.com/cvxgrp/cvxrisk) for risk models you can compose, and [cvxball](https://github.com/cvxgrp/cvxball) for the smallest enclosing sphere.
+### Stanford
 
-In 2025 I launched [Jebel Quant Research](https://github.com/jebel-quant) together with HE Omar Saif Ghobash — help with data, strategies and trading, and open source
+Visiting scholar in 2023, working with Stephen Boyd. Hence the [cvxgrp](https://github.com/cvxgrp) repositories:
+
+* [cvxcla](https://github.com/cvxgrp/cvxcla) — the critical line algorithm: exact efficient frontiers rather than sampled ones
+* [cvxmarkowitz](https://github.com/cvxgrp/cvxmarkowitz) — Markowitz builders on CVXPY that re-solve as assets and factors come and go, without recompiling
+* [cvxrisk](https://github.com/cvxgrp/cvxrisk) — risk models you can compose
+* [simulator](https://github.com/cvxgrp/simulator) — backtests small enough to read
+* [cvxball](https://github.com/cvxgrp/cvxball) — the smallest enclosing sphere
+
+### Jebel Quant Research
+
+In 2025 I launched [Jebel Quant Research](https://github.com/jebel-quant) with HE Omar Saif Ghobash. We help with data, strategies and trading, and we publish open source:
 
 * [rhiza](https://github.com/jebel-quant/rhiza) — one template repository that owns the boring parts of a Python project: CI, Makefile, linting, typing, test and coverage gates, docs build. A repo pins a template release and syncs, rather than drifting into its own configuration.
 * [rhiza-claude](https://github.com/jebel-quant/rhiza-claude) — the same workflow as slash commands for Claude Code: `/init`, `/update`, `/quality`, `/release`
 * [rhiza-education](https://github.com/jebel-quant/rhiza-education) — training for and with rhiza, alongside [a paper on what the plugin is for](https://jebel-quant.github.io/rhiza-claude/paper/rhiza-claude-intro.pdf)
 
-The point is leverage: configuration written once, reviewed once, then inherited — so the time goes into the research and not the plumbing.
+The point is leverage. Configuration is written once, reviewed once and then inherited, so the time goes into the research and not the plumbing.
 
-**[A Technology Vision for Quantitative Trading](https://jebel-quant.github.io/platform/vision.pdf)** — fourteen pages, out of my exposure to ADIA's Team Q, arguing that the industry's problems are organisational rather than technical. The handover model, research in Python reimplemented in C++, buys diffuse accountability, reinvented wheels and reconciliation as an organising principle. What replaces it is one environment for research and production, a checkerboard team, and quality at every stage instead of inspection at the end. I trained as a mechanic at AUDI first, so the factory analogies come from the shop floor: Ford's assembly line is what the industry adopted, Toyota's is better, and a professional kitchen — calm, every station visible to every other — is better still.
+### Writing
 
-Nearly 400 merged pull requests outside my own projects. The ones I keep returning to
+**[A Technology Vision for Quantitative Trading](https://jebel-quant.github.io/platform/vision.pdf)** is fourteen pages, written out of my exposure to ADIA's Team Q. Its argument is that the industry's problems are organisational, not technical. The handover model, where research is done in Python and reimplemented in C++, buys diffuse accountability, reinvented wheels and reconciliation as an organising principle. The replacement is one environment for research and production, a checkerboard team, and quality at every stage instead of inspection at the end.
+
+I trained as a mechanic at AUDI before any of this, so the factory analogies come from the shop floor. The industry adopted Ford's assembly line. Toyota's is better. A professional kitchen, calm, with every station visible to every other, is better still.
+
+### Upstream
+
+Nearly 400 merged pull requests outside my own projects. The ones I keep returning to:
 
 * [chebpy](https://github.com/chebpy/chebpy) — a Python implementation of Chebfun, the most direct continuation of the DPhil I could have hoped for
 * [loman](https://github.com/janushendersonassetallocation/loman) — computation graphs for quantitative research and trading
@@ -37,7 +58,9 @@ Nearly 400 merged pull requests outside my own projects. The ones I keep returni
 
 Smaller fixes, usually filed where a tool got in my way: [scipy](https://github.com/scipy/scipy), [cvxpy](https://github.com/cvxpy/cvxpy), [marimo](https://github.com/marimo-team/marimo), [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt), [Clarabel](https://github.com/oxfordcontrol/Clarabel.rs), [Kaleido](https://github.com/plotly/Kaleido), [finmarketpy](https://github.com/cuemacro/finmarketpy), [connector-x](https://github.com/sfu-db/connector-x), [ISLP labs](https://github.com/intro-stat-learning/ISLP_labs).
 
-The table below is regenerated nightly, so a new project joins it on its first release without anyone editing this file.
+### Diagnostics
+
+Every released project, with what is still open. The table is regenerated nightly, so a new project joins it on its first release without anyone editing this file.
 
 <!-- DIAGNOSTICS:START -->
 | | quality | coverage | downloads | issues | pull requests | branches | releases | latest | last commit |
@@ -71,4 +94,4 @@ The table below is regenerated nightly, so a new project joins it on its first r
 | [tschm/TinyCTA](https://github.com/tschm/TinyCTA) | [![code quality](https://img.shields.io/codefactor/grade/github/tschm/TinyCTA?label=)](https://www.codefactor.io/repository/github/tschm/TinyCTA) | [100%](https://tschm.github.io/TinyCTA/reports/html-coverage/index.html) | [![downloads](https://static.pepy.tech/personalized-badge/tinycta?period=month&units=international_system&left_color=black&right_color=orange&left_text=)](https://pepy.tech/project/tinycta) | [![open issues](https://img.shields.io/github/issues/tschm/TinyCTA?label=)](https://github.com/tschm/TinyCTA/issues) | [![open pull requests](https://img.shields.io/github/issues-pr/tschm/TinyCTA?label=)](https://github.com/tschm/TinyCTA/pulls) | 2 | 77 | [![latest release](https://img.shields.io/github/v/release/tschm/TinyCTA?label=&sort=semver)](https://github.com/tschm/TinyCTA/releases) | [![last commit](https://img.shields.io/github/last-commit/tschm/TinyCTA?label=)](https://github.com/tschm/TinyCTA/commits) |
 <!-- DIAGNOSTICS:END -->
 
-An issue that has been open for a year is not a backlog item, it is a decision that was never made.
+An issue that has been open for a year is not a backlog item. It is a decision that was never made.
